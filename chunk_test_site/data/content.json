@@ -1,0 +1,12 @@
+{
+  "site": {
+    "name": "Chunk Test Site",
+    "tagline": "A compact multi-file website built in controlled chunks.",
+    "year": 2026
+  },
+  "features": [
+    {"title": "Structured Build", "text": "HTML, CSS, JavaScript, JSON, SVG assets, validation, and reporting are separated cleanly."},
+    {"title": "Local Validation", "text": "A Node.js validation script checks file presence, JSON shape, and required page markers."},
+    {"title": "Generated Assets", "text": "SVG graphics are generated as project assets and referenced by the page."}
+  ]
+}

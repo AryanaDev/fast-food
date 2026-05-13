@@ -1,0 +1,340 @@
+[
+  {
+    "id": "tool-001",
+    "name": "Skyline Flow Builder",
+    "category": "Workflow",
+    "description": "A realistic workflow tool for AI automation teams that need structured execution, reporting, and operational clarity.",
+    "price": 15,
+    "tags": [
+      "workflow",
+      "ai",
+      "automation"
+    ],
+    "rating": 4.2
+  },
+  {
+    "id": "tool-002",
+    "name": "Skyline Inbox Triage Agent",
+    "category": "Communication",
+    "description": "A realistic communication tool for AI automation teams that need structured execution, reporting, and operational clarity.",
+    "price": 18,
+    "tags": [
+      "communication",
+      "ai",
+      "automation"
+    ],
+    "rating": 4.3
+  },
+  {
+    "id": "tool-003",
+    "name": "Skyline Lead Signal Monitor",
+    "category": "Sales",
+    "description": "A realistic sales tool for AI automation teams that need structured execution, reporting, and operational clarity.",
+    "price": 21,
+    "tags": [
+      "sales",
+      "ai",
+      "automation"
+    ],
+    "rating": 4.4
+  },
+  {
+    "id": "tool-004",
+    "name": "Skyline Support Copilot Desk",
+    "category": "Support",
+    "description": "A realistic support tool for AI automation teams that need structured execution, reporting, and operational clarity.",
+    "price": 24,
+    "tags": [
+      "support",
+      "ai",
+      "automation"
+    ],
+    "rating": 4.5
+  },
+  {
+    "id": "tool-005",
+    "name": "Skyline Campaign Autopilot",
+    "category": "Marketing",
+    "description": "A realistic marketing tool for AI automation teams that need structured execution, reporting, and operational clarity.",
+    "price": 27,
+    "tags": [
+      "marketing",
+      "ai",
+      "automation"
+    ],
+    "rating": 4.6
+  },
+  {
+    "id": "tool-006",
+    "name": "Skyline Meeting Memory",
+    "category": "Data",
+    "description": "A realistic data tool for AI automation teams that need structured execution, reporting, and operational clarity.",
+    "price": 30,
+    "tags": [
+      "data",
+      "ai",
+      "automation"
+    ],
+    "rating": 4.7
+  },
+  {
+    "id": "tool-007",
+    "name": "Skyline Data Cleanroom Agent",
+    "category": "Knowledge",
+    "description": "A realistic knowledge tool for AI automation teams that need structured execution, reporting, and operational clarity.",
+    "price": 33,
+    "tags": [
+      "knowledge",
+      "ai",
+      "automation"
+    ],
+    "rating": 4.8
+  },
+  {
+    "id": "tool-008",
+    "name": "Skyline Docs Intelligence Hub",
+    "category": "Security",
+    "description": "A realistic security tool for AI automation teams that need structured execution, reporting, and operational clarity.",
+    "price": 36,
+    "tags": [
+      "security",
+      "ai",
+      "automation"
+    ],
+    "rating": 4.9
+  },
+  {
+    "id": "tool-009",
+    "name": "Skyline Security Review Bot",
+    "category": "Analytics",
+    "description": "A realistic analytics tool for AI automation teams that need structured execution, reporting, and operational clarity.",
+    "price": 39,
+    "tags": [
+      "analytics",
+      "ai",
+      "automation"
+    ],
+    "rating": 4.2
+  },
+  {
+    "id": "tool-010",
+    "name": "Skyline Website Audit Agent",
+    "category": "Automation",
+    "description": "A realistic automation tool for AI automation teams that need structured execution, reporting, and operational clarity.",
+    "price": 42,
+    "tags": [
+      "automation",
+      "ai",
+      "automation"
+    ],
+    "rating": 4.3
+  },
+  {
+    "id": "tool-011",
+    "name": "Skyline Revenue Forecast Lens",
+    "category": "Workflow",
+    "description": "A realistic workflow tool for AI automation teams that need structured execution, reporting, and operational clarity.",
+    "price": 45,
+    "tags": [
+      "workflow",
+      "ai",
+      "automation"
+    ],
+    "rating": 4.4
+  },
+  {
+    "id": "tool-012",
+    "name": "Skyline Ops Incident Scribe",
+    "category": "Communication",
+    "description": "A realistic communication tool for AI automation teams that need structured execution, reporting, and operational clarity.",
+    "price": 48,
+    "tags": [
+      "communication",
+      "ai",
+      "automation"
+    ],
+    "rating": 4.5
+  },
+  {
+    "id": "tool-013",
+    "name": "Skyline QA Scenario Generator",
+    "category": "Sales",
+    "description": "A realistic sales tool for AI automation teams that need structured execution, reporting, and operational clarity.",
+    "price": 51,
+    "tags": [
+      "sales",
+      "ai",
+      "automation"
+    ],
+    "rating": 4.6
+  },
+  {
+    "id": "tool-014",
+    "name": "Skyline Customer Voice Miner",
+    "category": "Support",
+    "description": "A realistic support tool for AI automation teams that need structured execution, reporting, and operational clarity.",
+    "price": 54,
+    "tags": [
+      "support",
+      "ai",
+      "automation"
+    ],
+    "rating": 4.7
+  },
+  {
+    "id": "tool-015",
+    "name": "Skyline Onboarding Pathmaker",
+    "category": "Marketing",
+    "description": "A realistic marketing tool for AI automation teams that need structured execution, reporting, and operational clarity.",
+    "price": 57,
+    "tags": [
+      "marketing",
+      "ai",
+      "automation"
+    ],
+    "rating": 4.8
+  },
+  {
+    "id": "tool-016",
+    "name": "Skyline Procurement Radar",
+    "category": "Data",
+    "description": "A realistic data tool for AI automation teams that need structured execution, reporting, and operational clarity.",
+    "price": 60,
+    "tags": [
+      "data",
+      "ai",
+      "automation"
+    ],
+    "rating": 4.9
+  },
+  {
+    "id": "tool-017",
+    "name": "Skyline Research Brief Studio",
+    "category": "Knowledge",
+    "description": "A realistic knowledge tool for AI automation teams that need structured execution, reporting, and operational clarity.",
+    "price": 63,
+    "tags": [
+      "knowledge",
+      "ai",
+      "automation"
+    ],
+    "rating": 4.2
+  },
+  {
+    "id": "tool-018",
+    "name": "Skyline Ad Spend Optimizer",
+    "category": "Security",
+    "description": "A realistic security tool for AI automation teams that need structured execution, reporting, and operational clarity.",
+    "price": 66,
+    "tags": [
+      "security",
+      "ai",
+      "automation"
+    ],
+    "rating": 4.3
+  },
+  {
+    "id": "tool-019",
+    "name": "Skyline Inventory Pulse Agent",
+    "category": "Analytics",
+    "description": "A realistic analytics tool for AI automation teams that need structured execution, reporting, and operational clarity.",
+    "price": 69,
+    "tags": [
+      "analytics",
+      "ai",
+      "automation"
+    ],
+    "rating": 4.4
+  },
+  {
+    "id": "tool-020",
+    "name": "Skyline Policy Monitor",
+    "category": "Automation",
+    "description": "A realistic automation tool for AI automation teams that need structured execution, reporting, and operational clarity.",
+    "price": 72,
+    "tags": [
+      "automation",
+      "ai",
+      "automation"
+    ],
+    "rating": 4.5
+  },
+  {
+    "id": "tool-021",
+    "name": "Skyline Product Launch Planner",
+    "category": "Workflow",
+    "description": "A realistic workflow tool for AI automation teams that need structured execution, reporting, and operational clarity.",
+    "price": 75,
+    "tags": [
+      "workflow",
+      "ai",
+      "automation"
+    ],
+    "rating": 4.6
+  },
+  {
+    "id": "tool-022",
+    "name": "Skyline Social Content Engine",
+    "category": "Communication",
+    "description": "A realistic communication tool for AI automation teams that need structured execution, reporting, and operational clarity.",
+    "price": 78,
+    "tags": [
+      "communication",
+      "ai",
+      "automation"
+    ],
+    "rating": 4.7
+  },
+  {
+    "id": "tool-023",
+    "name": "Skyline Executive Snapshot",
+    "category": "Sales",
+    "description": "A realistic sales tool for AI automation teams that need structured execution, reporting, and operational clarity.",
+    "price": 81,
+    "tags": [
+      "sales",
+      "ai",
+      "automation"
+    ],
+    "rating": 4.8
+  },
+  {
+    "id": "tool-024",
+    "name": "Skyline Browser Task Runner",
+    "category": "Support",
+    "description": "A realistic support tool for AI automation teams that need structured execution, reporting, and operational clarity.",
+    "price": 84,
+    "tags": [
+      "support",
+      "ai",
+      "automation"
+    ],
+    "rating": 4.9
+  },
+  {
+    "id": "tool-025",
+    "name": "Skyline Knowledge Gap Scanner",
+    "category": "Marketing",
+    "description": "A realistic marketing tool for AI automation teams that need structured execution, reporting, and operational clarity.",
+    "price": 87,
+    "tags": [
+      "marketing",
+      "ai",
+      "automation"
+    ],
+    "rating": 4.2
+  },
+  {
+    "id": "tool-026",
+    "name": "Skyline Workflow Health Monitor",
+    "category": "Data",
+    "description": "A realistic data tool for AI automation teams that need structured execution, reporting, and operational clarity.",
+    "price": 90,
+    "tags": [
+      "data",
+      "ai",
+      "automation"
+    ],
+    "rating": 4.3
+  }
+]

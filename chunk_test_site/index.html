@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Chunk Test Site</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <img src="./assets/logo.svg" alt="Chunk Test Site logo" class="logo">
+    <nav aria-label="Main navigation">
+      <a href="#features">Features</a>
+      <a href="#status">Status</a>
+      <a href="#report">Report</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Multi-step project</p>
+        <h1 id="site-name">Chunk Test Site</h1>
+        <p id="tagline" class="lead">Loading project data.</p>
+        <button id="status-button" type="button">Run page check</button>
+      </div>
+      <img src="./assets/hero.svg" alt="Abstract website project graphic">
+    </section>
+    <section id="features" class="section">
+      <h2>Project Features</h2>
+      <div id="feature-grid" class="grid" aria-live="polite"></div>
+    </section>
+    <section id="status" class="section panel">
+      <h2>Runtime Status</h2>
+      <p id="status-text">JavaScript has not reported yet.</p>
+    </section>
+    <section id="report" class="section">
+      <h2>Build Report</h2>
+      <p>This page is paired with scripts/validate.mjs and FINAL_REPORT.md.</p>
+    </section>
+  </main>
+  <footer><p>Generated for controlled chunk validation.</p></footer>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

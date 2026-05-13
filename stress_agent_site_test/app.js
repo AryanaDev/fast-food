@@ -1,0 +1,16 @@
+const state={products:[],searchTerm:"",category:"all",sortMode:"rating-desc"};
+const productGrid=document.querySelector("#productGrid");
+const searchInput=document.querySelector("#searchInput");
+const categoryFilter=document.querySelector("#categoryFilter");
+const sortSelect=document.querySelector("#sortSelect");
+const statusSummary=document.querySelector("#statusSummary");
+function matchesSearch(product,searchTerm){const q=searchTerm.trim().toLowerCase();if(!q)return true;return [product.name,product.description,product.category,...(product.tags||[])].join(" ").toLowerCase().includes(q)}
+function matchesCategory(product,category){return category==="all"||product.category===category}
+function sortProducts(products,sortMode){const sorted=[...products];if(sortMode==="rating-desc")sorted.sort((a,b)=>b.rating-a.rating||a.name.localeCompare(b.name));if(sortMode==="rating-asc")sorted.sort((a,b)=>a.rating-b.rating||a.name.localeCompare(b.name));if(sortMode==="price-asc")sorted.sort((a,b)=>a.price-b.price||a.name.localeCompare(b.name));if(sortMode==="price-desc")sorted.sort((a,b)=>b.price-a.price||a.name.localeCompare(b.name));return sorted}
+function visibleProducts(){return sortProducts(state.products.filter(p=>matchesSearch(p,state.searchTerm)&&matchesCategory(p,state.category)),state.sortMode)}
+function renderStatus(items){const avg=items.length?(items.reduce((s,p)=>s+p.rating,0)/items.length).toFixed(2):"0.00";statusSummary.textContent=`${items.length} of ${state.products.length} tools shown · Average rating ${avg}★ · Category: ${state.category}`}
+function renderProducts(){const items=visibleProducts();productGrid.innerHTML="";if(!items.length){productGrid.innerHTML='<article class="card"><h3>No tools found</h3><p>Try a broader search.</p></article>';renderStatus(items);return}for(const p of items){const card=document.createElement("article");card.className="card";card.innerHTML=`<h3>${p.name}</h3><p>${p.description}</p><strong>${p.category}</strong><p>$${p.price}/mo · ${p.rating.toFixed(1)}★</p><small>${p.tags.map(t=>"#"+t).join(" ")}</small>`;productGrid.appendChild(card)}renderStatus(items)}
+function populateCategories(){for(const category of [...new Set(state.products.map(p=>p.category))].sort()){const opt=document.createElement("option");opt.value=category;opt.textContent=category;categoryFilter.appendChild(opt)}}
+function bindControls(){searchInput.addEventListener("input",e=>{state.searchTerm=e.target.value;renderProducts()});categoryFilter.addEventListener("change",e=>{state.category=e.target.value;renderProducts()});sortSelect.addEventListener("change",e=>{state.sortMode=e.target.value;renderProducts()})}
+async function loadProducts(){try{const res=await fetch("data/products.json",{cache:"no-store"});state.products=await res.json();populateCategories();bindControls();renderProducts()}catch(err){statusSummary.textContent="Could not load products.json. Use a local server.";productGrid.innerHTML='<article class="card"><h3>Data loading issue</h3><p>'+err.message+"</p></article>"}}
+loadProducts();
